@@ -1,0 +1,13 @@
+{
+  "appId": "com.bettermusic.player",
+  "appName": "BetterMusic",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#101014"
+  },
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
